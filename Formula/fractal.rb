@@ -1,28 +1,28 @@
 class Fractal < Formula
   desc "CLI for Fractal, the Omni deployment platform"
   homepage "https://fractal.omni.dev"
-  version "0.1.0.14"
+  version "0.1.0.16"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v14/fractal-darwin-arm64"
-      sha256 "19ae2aba0e1d4c79a7adb838d705d8abbc2f16dd1921ccf0b5ea1a2e16685bd6"
+      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v16/fractal-darwin-arm64"
+      sha256 "9d56ed1523fc124dccfc29818b99384eb79f925261191f95745bc88ef939c53f"
     end
     on_intel do
-      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v14/fractal-darwin-amd64"
-      sha256 "6fe4c7ef578a98456c115f5b64db19812c9bc257aa05b91f73d4cedc0cb23f74"
+      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v16/fractal-darwin-amd64"
+      sha256 "6c6ec25c2909174652d9bcb93d4aca2f60cdb309685b511eccdca9125047316b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v14/fractal-linux-arm64"
-      sha256 "4aaeac643cb2fd4da5b95e6de8ce41f23c366b29bcfc7889fa42849d9bcc361a"
+      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v16/fractal-linux-arm64"
+      sha256 "d829c6b75acd38be0f22e22cfae19a2e9cbcf339b348a04a61149fa36f77ce72"
     end
     on_intel do
-      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v14/fractal-linux-amd64"
-      sha256 "214858ad092fa00e6f4309dba0adee0aa81e4733eb80499fab72cdd7efee1142"
+      url "https://github.com/omnidotdev/fractal-cli/releases/download/cli-v16/fractal-linux-amd64"
+      sha256 "569a1757e38c6f53eab7762e267c72ed83fcbcc5ba5202ec87a8601d8c61f924"
     end
   end
 
