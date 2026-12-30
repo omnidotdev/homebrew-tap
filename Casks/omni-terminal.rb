@@ -1,6 +1,6 @@
 cask "omni-terminal" do
-  version "0.4.6"
-  sha256 "65103ad08e6b380fe4aae857d0b8706330cd40839cca36809731564a5a1f83db"
+  version "0.4.7"
+  sha256 "93628b33f5e6b2b80d56de7ab0eb7a782802184b619e12ea20da3b825ce4949d"
 
   url "https://github.com/omnidotdev/terminal/releases/download/v#{version}/OmniTerminal-v#{version}.dmg"
   name "Omni Terminal"
