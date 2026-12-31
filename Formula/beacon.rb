@@ -1,36 +1,39 @@
 class Beacon < Formula
   desc "Voice and messaging gateway for AI assistants"
   homepage "https://beacon.omni.dev"
-  version "0.2.1"
+  version "0.2.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.1/beacon-aarch64-apple-darwin.tar.gz"
-      sha256 "2f236b2381be63dec7703956e0c5715d194b039a416d5bc5455a33acbdebaff8"
+      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.2/beacon-aarch64-apple-darwin.tar.gz"
+      sha256 "7d02268f26a01ac59844bf1568c8ff4a605b1ccbe4c659663e911f88ae057726"
     end
     on_intel do
-      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.1/beacon-x86_64-apple-darwin.tar.gz"
-      sha256 "dab7b0f21cdf7c6a6b1e6510adfbf66787257a6de4dc4804e479ef9448e9e3a9"
+      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.2/beacon-x86_64-apple-darwin.tar.gz"
+      sha256 "417855b14d876847950aaffbe72c77e203c5b7312c8c4684d4760a76f3ef002f"
     end
   end
 
   on_linux do
+    depends_on "patchelf" => :build
     depends_on "alsa-lib"
     depends_on "openssl@3"
 
     on_arm do
-      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.1/beacon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a1cd833ee15d4872a346fcc029a9c6179c8a092c7480fd5ea45ea0e7778c57b3"
+      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.2/beacon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ea2c43f9e7ef572fbe8a211503af91070f8de8ed257990090f9d4e8693e04eb3"
     end
     on_intel do
-      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.1/beacon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0261364d5ca4dc6955183abbc9ec8eb8f1118236e3b8424703a0450992b943d5"
+      url "https://github.com/omnidotdev/beacon/releases/download/v0.2.2/beacon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2f6c33b7efd2838fe241a3ffc97810e483e9b7e2dfb7427b982465d6c60c8816"
     end
   end
 
   def install
     bin.install "beacon"
+    # Point the prebuilt binary at the libraries Homebrew installed
+    system "patchelf", "--set-rpath", HOMEBREW_PREFIX/"lib", bin/"beacon" if OS.linux?
   end
 
   test do
