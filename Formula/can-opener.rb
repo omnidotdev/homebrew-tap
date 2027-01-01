@@ -1,5 +1,5 @@
 class CanOpener < Formula
-  desc "Rebuild the tools you use as software you own"
+  desc "Turn closed source into open source"
   homepage "https://canopener.omni.dev"
   version "0.2.0"
   license "Apache-2.0"
@@ -7,22 +7,22 @@ class CanOpener < Formula
   on_macos do
     on_arm do
       url "https://github.com/omnidotdev/can-opener/releases/download/v0.2.0/can-opener-aarch64-apple-darwin.tar.gz"
-      sha256 "feb2849c81eb4e620d4fbc424bbfec5736bb2b8301b90f2027219c2f39cbd6fc"
+      sha256 "4c5f645640b387d5587def97ef9372fb839340a91fb7cec5d7d52796896253f4"
     end
     on_intel do
       url "https://github.com/omnidotdev/can-opener/releases/download/v0.2.0/can-opener-x86_64-apple-darwin.tar.gz"
-      sha256 "09476487f8f54d5f6f5406ba7e0e37dfa6087bf96c68c09413f1251796b4a2fa"
+      sha256 "9b2cf2259a61dd42fae500ea551a7fec1f138dce07abd35fee47b032e8b9f062"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/omnidotdev/can-opener/releases/download/v0.2.0/can-opener-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "489ba2c18ed03e8160d561eb2fb9acc2f998de26b0b8b81401b25589807344d1"
+      sha256 "3a565095275cbbb9f1a058b0a5462a0c704d34328003002a121241e0dfd6871a"
     end
     on_intel do
       url "https://github.com/omnidotdev/can-opener/releases/download/v0.2.0/can-opener-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "63c25b04b9a6a41ea4e8490e8b59fa2a51b9c6b7e6ac25c8f4f88ba68df51ff6"
+      sha256 "c10f67ae02127465d605ff38251083775ba5c416d5fc2d421a15db67a810702c"
     end
   end
 
