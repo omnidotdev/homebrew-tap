@@ -1,28 +1,28 @@
 class CanOpener < Formula
   desc "Open source anything"
   homepage "https://canopener.omni.dev"
-  version "0.3.0"
+  version "0.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/omnidotdev/can-opener/releases/download/v0.3.0/can-opener-aarch64-apple-darwin.tar.gz"
-      sha256 "3ce70daef3bb5f0db09c3ae1afbb18bb7fa31f7a4ee6c63f116d6d0ae2ce1c00"
+      url "https://github.com/omnidotdev/can-opener/releases/download/v0.4.0/can-opener-aarch64-apple-darwin.tar.gz"
+      sha256 "8513c6248831265981fdfdc37fdde5b7831840fdb1335c6dddb210d22625a59b"
     end
     on_intel do
-      url "https://github.com/omnidotdev/can-opener/releases/download/v0.3.0/can-opener-x86_64-apple-darwin.tar.gz"
-      sha256 "e699fd06011d694f0456e9b9e040c852c61e0f140644779276d7b72275370d1d"
+      url "https://github.com/omnidotdev/can-opener/releases/download/v0.4.0/can-opener-x86_64-apple-darwin.tar.gz"
+      sha256 "98cf6c6399494734b694e7df35702517737ad87a0aaf440bc933e3d4f63eb8ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/omnidotdev/can-opener/releases/download/v0.3.0/can-opener-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "06782ff78b32ff573ea243c306ae33767a0a590ffea2803c3952ae8de01a56d0"
+      url "https://github.com/omnidotdev/can-opener/releases/download/v0.4.0/can-opener-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b84292ebda8f3d9992b3d29c78b218f98e9a35fc1b559715ad4e830af74c842c"
     end
     on_intel do
-      url "https://github.com/omnidotdev/can-opener/releases/download/v0.3.0/can-opener-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d326db448f50922f660dfa58a1a932503039d67f858790f4996947ea3e676248"
+      url "https://github.com/omnidotdev/can-opener/releases/download/v0.4.0/can-opener-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "56cd5ce2b3d60e0e2c9203f932b4bf3bdae0b5159c6add18531866b2c89df294"
     end
   end
 
